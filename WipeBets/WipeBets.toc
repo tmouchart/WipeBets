@@ -1,0 +1,9 @@
+## Interface: 120000
+## Title: WipeBets
+## Notes: Place bets on what happens next in your group! A fun social mini-game for dungeons & raids.
+## Author: Thomas
+## Version: 1.0.0
+## SavedVariables: WipeBetsDB
+
+Core.lua
+UI.lua
